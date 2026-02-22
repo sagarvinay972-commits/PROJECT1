@@ -1,0 +1,9 @@
+Emp_ID,Name,Department,Age,Salary,Experience,Salary_per_Year,Experience_Level,Salary_Rank
+101,Amit,HR,25,35000,2,420000.0,junior,8.0
+102,Neha,IT,28,55000,5,660000.0,mid,6.0
+103,Ravi,IT,35,60000,8,720000.0,mid,4.0
+104,Pooja,Finance,42,75000,15,900000.0,senior,2.0
+105,Karan,HR,30,40000,4,480000.0,junior,7.0
+106,Sneha,Finance,38,72000,12,864000.0,senior,3.0
+107,Arjun,IT,26,58000,3,696000.0,junior,5.0
+108,Meena,HR,45,80000,20,960000.0,senior,1.0
